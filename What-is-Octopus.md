@@ -1,0 +1,1 @@
+Octopus is a general purpose open source task scheduler application. It is a simple and powerful way to manage your enterprise tasks. You can use octopus for managing, and monitoring your periodic tasks, as well as linking and grouping related tasks. You can also manage the dependency hierarchy between the tasks.
