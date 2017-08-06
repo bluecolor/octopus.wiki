@@ -1,3 +1,3 @@
 #### User Guide
-* [What is Octopus](WhatisOctopus)
+* [What is Octopus](What-is-Octopus)
 * [Installation](Installation)
