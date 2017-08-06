@@ -3,3 +3,4 @@
 * [Installation](Installation)
 * [Configuration](Configuration)
   - [Repository Configuration](Repository-Configuration)
+  - [Console Configuration](Console-Configuration)
