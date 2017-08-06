@@ -1,0 +1,1 @@
+Octopus scheduler does not require any installation you can just extract the archive file and run the executable. Before running, although it is not required, you may need to configure the application. For the configuration options please refer to Configuration documentation.
