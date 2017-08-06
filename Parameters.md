@@ -1,0 +1,1 @@
+Parameters are shared variables for the tasks. You can define a parameter by using the parameters menu on the sidebar. You can then use that parameter on the task script. For example lets say you defined a parameter like MY_PARAM then you can use that parameter in the task script like `.{MY_PARAM}`
