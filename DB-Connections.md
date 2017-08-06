@@ -1,0 +1,1 @@
+Octopus uses JDBC for DB connections. Which means you can connect to any type of database if you have the JDBC driver. You need to download the JDBC driver for the target db system and place the driver file under `OCTOPUS/libs` directory. Then you can create the connection by using the Connections menu and selecting JDBC - Database as connection type.
