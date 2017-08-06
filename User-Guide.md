@@ -1,4 +1,4 @@
-This document contains information on how to use Octopus, the task scheduler system which you can access from the web browser.
+This guide contains information on how to use Octopus, the task scheduler system which you can access from the web browser.
 
 Contents
  * User Management
