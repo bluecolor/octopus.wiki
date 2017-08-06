@@ -12,3 +12,6 @@ If you created the system user successfully then you are ready to go for creatin
 * Select users menu on the sidebar navigation panel
 * Press the plus button on the top left of the user table
 * Fill the user information.
+
+### User Passwords
+First thing you will realize after creating a user is the passwords are auto assigned for the created users. So the question is, how the users know their passwords? The answer depends on whether you have active mail server settings or not. Mail server settings are explained in the Settings section so lets skip this and come back the original question. First of all if you have a running mail server and told the octopus about it then a random password is generated and e mailed to the user that you created. If you do not have an active mail server then octopus generates a password that is same with the username of the new user. In that case users are encouraged to change their passwords after first login.
