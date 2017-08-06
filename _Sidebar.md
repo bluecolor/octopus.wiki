@@ -1,2 +1,3 @@
-Demo
-demo
+User Guide
+* What is Octopus
+* Installation
