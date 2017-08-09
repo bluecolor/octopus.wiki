@@ -17,6 +17,8 @@
   - [Tasks](Tasks)
   - [Sessions](Sessions)
   - [Settings](Settings)
+    * Mail Settings
+    * Slack Integration
 * Screenshots
 
 
