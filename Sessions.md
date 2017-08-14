@@ -1,1 +1,1 @@
-Sessions are collection of running instances of tasks. Sessions are created either from [Run Plan](Run-Plan)
+Sessions are collection of running instances of tasks. Sessions are created either from [Run Plans](Run-Plans)
