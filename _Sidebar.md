@@ -19,6 +19,7 @@
   - [Settings](Settings)
     * Mail Settings
     * Slack Integration
+  - [Preferences](Preferences)
 * Screenshots
 
 
